@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "esanchma.mcp-compat",
+	"version": "0.1.0",
+	"title": "MCP compatibility",
+	"description": "Sync Pi coding agent's user MCP servers into Global.",
+	"requires": ["pi.mcp"]
+}
